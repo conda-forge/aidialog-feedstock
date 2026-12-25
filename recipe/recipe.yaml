@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.0.56"
+  version: "0.0.57"
 
 package:
   name: aidialog
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/a/aidialog/aidialog-${{ version }}.tar.gz
-  sha256: d2dd63684844f5c1d169ad5191f5138187d8914fb1f2d3724cd3b7dcd34dcdd0
+  sha256: 1886c523fe92aad8787a205d3bb69ed6c61bd382860e424b52447de2bfbe8dd6
 
 build:
   number: 0
@@ -31,7 +31,7 @@ requirements:
     - pip
   run:
     - python >=${{ python_min }}
-    - fastcore >=2.3.34
+    - fastcore >=2.3.38
 
 tests:
   - python:
