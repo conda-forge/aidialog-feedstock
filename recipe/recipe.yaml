@@ -31,7 +31,7 @@ requirements:
     - pip
   run:
     - python >=${{ python_min }}
-    - fastcore >=2.3.34
+    - fastcore >=2.3.38
 
 tests:
   - python:
