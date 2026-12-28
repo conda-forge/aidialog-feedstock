@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.0.58"
+  version: "0.0.59"
 
 package:
   name: aidialog
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/a/aidialog/aidialog-${{ version }}.tar.gz
-  sha256: 12dac34f48d6af8f677dc94c811ee574a295eccd3254439c427119945bda0244
+  sha256: b655a46e87dc61e158130651e711528f583e43dc9dae0e3b27d1c46379d52567
 
 build:
   number: 0
